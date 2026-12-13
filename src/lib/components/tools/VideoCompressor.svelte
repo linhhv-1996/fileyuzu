@@ -3,7 +3,7 @@
     import { compressVideoFile } from '$lib/utils/video-compressor';
     import { createTimer } from '$lib/utils/timer';
     import Share from '../Share.svelte';
-    import { adsManager } from '$lib/utils/adsManager';
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
 
     // Ads
     // #7293925-7293929
@@ -309,7 +309,7 @@
             <div class="done-cta">
                 <button class="btn-dl" onclick={() => {
 
-                    // adsManager.triggerAd(AD_LINKS, 'video_compressor_download');
+                    triggerDownloadAd('video_compressor_download');
 
                     setTimeout(() => {
                         if (compressedFile && videoUrl) {

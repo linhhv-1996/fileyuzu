@@ -3,7 +3,7 @@
     import { formatSize } from '$lib/utils';
     import { convertVideoFile } from '$lib/utils/video-converter';
     import { createTimer } from '$lib/utils/timer';
-    import { adsManager } from '$lib/utils/adsManager';
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
 
     // Ads
     // #7293941-7293945
@@ -290,7 +290,7 @@
             <div class="done-cta">
                 <button class="btn-dl" onclick={() => {
 
-                    // adsManager.triggerAd(AD_LINKS, 'video_compressor_download');
+                    triggerDownloadAd('video_converter_download');
 
                     setTimeout(() => {
                         if (convertedFile && videoUrl) {

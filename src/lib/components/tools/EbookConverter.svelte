@@ -2,7 +2,7 @@
     import { onMount, tick } from 'svelte';
     import Share from '../Share.svelte';
     import { formatSize } from '$lib/utils';
-    import { adsManager } from "$lib/utils/adsManager";
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     
     const AD_LINKS = [
         'aHR0cHM6Ly9vbWcxMC5jb20vNC8xMTY0MTE3MA=='
@@ -357,7 +357,7 @@
                 <!-- <hr class="settings-divider" /> -->
                 <div class="done-cta">
                     <button class="btn-dl" onclick={() => {
-                        // adsManager.triggerAd(AD_LINKS, 'ebook_converter_download');
+                        triggerDownloadAd('ebook_converter_download');
                         setTimeout(() => {
                             if (outputUrl && selectedFile) {
                                 const a = document.createElement('a');

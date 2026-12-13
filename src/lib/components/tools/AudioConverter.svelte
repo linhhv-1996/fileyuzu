@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { formatSize } from '$lib/utils';
     import { convertAudioFile } from '$lib/utils/audio-converter';
@@ -155,6 +156,7 @@
     }
     
     async function downloadAllAsZip() {
+        triggerDownloadAd('audio_converter_download_zip');
         const jszipModule = await import("jszip");
         const JSZip = jszipModule.default || jszipModule;
         const zip = new JSZip();
@@ -294,6 +296,7 @@
                                 </div>
                                 <button class="btn-icon" aria-label="Download" onclick={() => {
                                     if (item.convertedFile && item.objectUrl) {
+                                        triggerDownloadAd('audio_converter_download');
                                         const a = document.createElement('a');
                                         a.href = item.objectUrl;
                                         a.download = item.convertedFile.name;

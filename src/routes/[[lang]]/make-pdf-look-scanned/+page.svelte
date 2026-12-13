@@ -1,5 +1,4 @@
 <script lang="ts">
-    import TopBanner from '$lib/components/Ads/TopBanner.svelte';
     import Seo from '$lib/components/Seo.svelte';
     import { page } from '$app/stores';
     import { t } from '$lib/i18n/config';
@@ -11,7 +10,6 @@
     import WhyUse from '$lib/components/WhyUse.svelte';
     import Faq from '$lib/components/Faq.svelte';
     import RelatedTools from '$lib/components/RelatedTools.svelte';
-// import AdcashBanner from '$lib/components/Ads/AdcashBanner.svelte';
 // import YandexBanner from '$lib/components/Ads/YandexBanner.svelte';
 // import { adsConfig } from '$lib/config/ads';
 // import AdsterraBanner from '$lib/components/Ads/AdsterraBanner.svelte';
@@ -52,7 +50,6 @@
 
 <div class="grid">
     <main>
-        <TopBanner />
         <PDFLookScanner texts={scannerTexts} />
         <SEOContent content={$page.data.seoContent} />
     </main>

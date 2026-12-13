@@ -2,7 +2,7 @@
     import Share from '../Share.svelte';
     import { formatSize } from '$lib/utils';
     import PDFWorker from '../../workers/pdf-compress-worker.ts?worker';
-    import { adsManager } from '$lib/utils/adsManager';
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
 
     // Ads
     // #7293917-7293921
@@ -344,7 +344,7 @@
             <div class="done-cta">
                 <button class="btn-dl" onclick={() => {
 
-                    // adsManager.triggerAd(AD_LINKS, 'pdf_compressor_download');
+                    triggerDownloadAd('pdf_compressor_download');
                     
                     setTimeout(() => {
                         if (compressedFile && pdfUrl) {

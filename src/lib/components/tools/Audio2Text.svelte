@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { onDestroy, onMount } from "svelte";
     import { tick } from "svelte";
@@ -240,6 +241,7 @@
     }
 
     function downloadText() {
+        triggerDownloadAd('audio_to_text_download');
         const textContent = transcribedText
             .map((chunk) => chunk.text)
             .join(" ");

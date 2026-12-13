@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { onMount, tick, onDestroy } from 'svelte';
     import JSZip from 'jszip';
@@ -194,6 +195,7 @@
     }
 
     async function downloadAllZip() {
+        triggerDownloadAd('heic_converter_download_zip');
         const doneFiles = files.filter(f => f.status === 'done' && f.resultBlob && f.resultName);
         if (doneFiles.length === 0) return;
 
@@ -288,7 +290,7 @@
 
                             <div class="file-actions">
                                 {#if f.status === 'done' && f.resultUrl && f.resultName}
-                                    <a href={f.resultUrl} download={f.resultName} class="btn-icon" title="Download">
+                                    <a href={f.resultUrl} download={f.resultName} onclick={() => triggerDownloadAd('heic_converter_download')} class="btn-icon" title="Download">
                                         <i class="ti ti-download"></i>
                                     </a>
                                 {/if}
@@ -321,7 +323,7 @@
                                 <img src={f.resultUrl} alt={f.resultName} />
                                 <div class="image-actions">
                                     <span class="badge">{i + 1}</span>
-                                    <a href={f.resultUrl} download={f.resultName} class="btn-dl-img" title="Download">
+                                    <a href={f.resultUrl} download={f.resultName} onclick={() => triggerDownloadAd('heic_converter_download')} class="btn-dl-img" title="Download">
                                         <i class="ti ti-download"></i>
                                     </a>
                                 </div>
@@ -334,7 +336,7 @@
             <hr class="settings-divider mt-4">
             <div class="done-cta">
                 {#if outputFormat === 'pdf' && pdfBlobUrl}
-                    <a href={pdfBlobUrl} download="converted_images.pdf" class="btn-dl w-full justify-center" style="text-decoration: none;">
+                    <a href={pdfBlobUrl} download="converted_images.pdf" onclick={() => triggerDownloadAd('heic_converter_download_pdf')} class="btn-dl w-full justify-center" style="text-decoration: none;">
                         <i class="ti ti-download" aria-hidden="true"></i>
                         <span class="cta-desktop">{texts['heic_converter.btn.download'] || ""}</span>
                         <span class="cta-mobile hidden-el">{texts['heic_converter.btn.download'] || ""}</span>
@@ -348,7 +350,7 @@
                         </button>
                     {:else if files.filter(f => f.status === 'done').length === 1}
                         {#each files.filter(f => f.status === 'done') as f}
-                            <a href={f.resultUrl} download={f.resultName} class="btn-dl w-full justify-center" style="text-decoration: none;">
+                            <a href={f.resultUrl} download={f.resultName} onclick={() => triggerDownloadAd('heic_converter_download')} class="btn-dl w-full justify-center" style="text-decoration: none;">
                                 <i class="ti ti-download" aria-hidden="true"></i>
                                 <span class="cta-desktop">{texts['heic_converter.btn.download'] || ''}</span>
                                 <span class="cta-mobile hidden-el">{texts['heic_converter.btn.download'] || 'Download'}</span>

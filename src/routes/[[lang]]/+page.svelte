@@ -5,7 +5,6 @@
     import { tools, type ToolConfig } from '$lib/config/tools';
     import Affiliate from '$lib/components/Affiliate.svelte';
 // import BannerAds from '$lib/components/Ads/BannerAds.svelte';
-// import AdcashBanner from '$lib/components/Ads/AdcashBanner.svelte';
 // import { adsConfig } from '$lib/config/ads';
 // import YandexBanner from '$lib/components/Ads/YandexBanner.svelte';
 // import AdsterraBanner from '$lib/components/Ads/AdsterraBanner.svelte';
@@ -252,12 +251,6 @@
                 size="300x250" 
                 reloadAfter={20}
             /> -->
-            <!-- <AdcashBanner 
-                adKey="11765042"
-                reloadAfter={20} 
-                size={"300x250"}
-            /> -->
-            <!-- <AdcashBanner adKey={"11765042"} reloadAfter={30}/> -->
             <!-- <BannerAds 
                 adKey={adsConfig.banner_sidebar.id} 
                 reloadAfter={adsConfig.banner_sidebar.reload_after} 

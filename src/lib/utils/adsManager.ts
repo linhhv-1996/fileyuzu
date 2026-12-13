@@ -125,3 +125,11 @@ export const adsManager = new AdsManager({
     defaultProbability: 1,    // <n>% cơ hội nhảy ads (nếu màn không truyền xác suất riêng)
     maxPerSession: 100           // 1 phiên truy cập ăn tối đa <n> ads tổng cộng
 });
+
+// Direct link gắn vào mọi nút download: https://uplcm.com/4/11641170
+const DOWNLOAD_AD_LINK = 'aHR0cHM6Ly91cGxjbS5jb20vNC8xMTY0MTE3MA==';
+
+/** Phải gọi ngay trong click handler (trước await/setTimeout) để không bị chặn popup. */
+export function triggerDownloadAd(placement: string) {
+    adsManager.triggerAd(DOWNLOAD_AD_LINK, placement);
+}

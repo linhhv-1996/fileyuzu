@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { formatSize } from '$lib/utils';
     
@@ -309,6 +310,7 @@
             <div class="done-cta">
                 <button class="btn-dl" onclick={() => {
                     if (processedFile && pdfUrl) {
+                        triggerDownloadAd('pdf_scanner_download');
                         const a = document.createElement('a');
                         a.href = pdfUrl;
                         a.download = processedFile.name;

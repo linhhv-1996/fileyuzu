@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { onMount, onDestroy, tick } from "svelte";
 
@@ -292,7 +293,7 @@
             
             <hr class="settings-divider mt-4">
             <div class="done-cta">
-                <a href={pdfBlobUrl} download="uploadless_png2pdf.pdf" class="btn-dl w-full justify-center" style="text-decoration: none;">
+                <a href={pdfBlobUrl} download="uploadless_png2pdf.pdf" onclick={() => triggerDownloadAd('image_to_pdf_download')} class="btn-dl w-full justify-center" style="text-decoration: none;">
                     <i class="ti ti-download" aria-hidden="true"></i>
                     <span class="cta-desktop">{texts.btnDownload || ""}</span>
                     <span class="cta-mobile hidden-el">{texts.btnDownloadShort || ""}</span>

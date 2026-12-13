@@ -1,5 +1,4 @@
 <script lang="ts">
-    import TopBanner from '$lib/components/Ads/TopBanner.svelte';
     import Seo from '$lib/components/Seo.svelte';
     import { page } from '$app/stores';
     import { t } from '$lib/i18n/config';
@@ -9,7 +8,6 @@
     import SEOContent from '$lib/components/SEOContent.svelte';
     import RelatedTools from '$lib/components/RelatedTools.svelte';
     import Affiliate from '$lib/components/Affiliate.svelte';
-// import AdcashBanner from '$lib/components/Ads/AdcashBanner.svelte';
 // import BannerAds from '$lib/components/Ads/BannerAds.svelte';
 // import { adsConfig } from '$lib/config/ads';
 // import YandexBanner from '$lib/components/Ads/YandexBanner.svelte';
@@ -48,7 +46,6 @@
 
 <div class="grid">
     <main>
-        <TopBanner />
         <EbookConverter texts={converterTexts} />
         <SEOContent content={$page.data.seoContent} />
     </main>

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { tick } from 'svelte';
     import { formatSize } from '$lib/utils';
@@ -299,6 +300,7 @@
     }
 
     async function downloadAll() {
+        triggerDownloadAd('extract_frames_download_zip');
         const jszipModule = await import("jszip");
         const JSZip = jszipModule.default || jszipModule;
         const zip = new JSZip();
@@ -539,7 +541,7 @@
                             <div class="frame-item">
                                 <img src={frame.url} alt={frame.filename} />
                                 <div class="frame-overlay">
-                                    <a href={frame.url} download={frame.filename} class="btn-download-icon" aria-label="Download">
+                                    <a href={frame.url} download={frame.filename} onclick={() => triggerDownloadAd('extract_frames_download')} class="btn-download-icon" aria-label="Download">
                                         <i class="ti ti-download" aria-hidden="true"></i>
                                     </a>
                                 </div>

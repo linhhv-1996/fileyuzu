@@ -1,5 +1,4 @@
 <script lang="ts">
-    import TopBanner from '$lib/components/Ads/TopBanner.svelte';
     import Seo from '$lib/components/Seo.svelte';
     import { page } from '$app/stores';
     import { t } from '$lib/i18n/config';
@@ -11,7 +10,6 @@
     import Affiliate from '$lib/components/Affiliate.svelte';
 // import BannerAds from '$lib/components/Ads/BannerAds.svelte';
 // import { adsConfig } from '$lib/config/ads';
-// import AdcashBanner from '$lib/components/Ads/AdcashBanner.svelte';
 // import YandexBanner from '$lib/components/Ads/YandexBanner.svelte';
     
     let dict = $derived($page.data.dict);
@@ -54,7 +52,6 @@
 
 <div class="grid">
     <main>
-        <TopBanner />
         <BarcodeGenerator texts={generatorTexts} />
         <SEOContent content={$page.data.seoContent} />
     </main>

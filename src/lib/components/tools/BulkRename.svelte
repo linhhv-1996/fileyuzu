@@ -1,4 +1,5 @@
 <script lang="ts">
+    import { triggerDownloadAd } from '$lib/utils/adsManager';
     import Share from '../Share.svelte';
     import { onMount } from "svelte";
     import JSZip from "jszip";
@@ -148,6 +149,7 @@
     }
 
     async function downloadZIP() {
+        triggerDownloadAd('bulk_rename_download_zip');
         if (files.length === 0) return;
         status = "processing";
         try {
