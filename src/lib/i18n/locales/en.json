@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "FREE",
-    "promo.tapir.message": "Make low-resolution videos look sharper and clearer",
-    "promo.tapir.cta": "Upscale free with Tapir",
+    "promo.tapir.card.title": "Blurry video or photo?",
+    "promo.tapir.card.video.name": "Upscale video to 4K",
+    "promo.tapir.card.video.desc": "Old, small or compressed clips → sharp MP4",
+    "promo.tapir.card.image.name": "Enlarge photos 4x",
+    "promo.tapir.card.image.desc": "Small photos, big and crisp. No sign-up",
+    "promo.tapir.card.ai_tip": "Making AI content? Generate at 720p video or 2K image, upscale free, save credits.",
     "blog.toc": "Table of Contents",
     "blog.subtitle": "Useful guides, practical tips, and occasional updates from UploadLess.",
     "blog.read_article": "Read article",

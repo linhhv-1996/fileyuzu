@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "無料",
-    "promo.tapir.message": "低解像度の動画を、より鮮明でくっきりした映像に",
-    "promo.tapir.cta": "無料でアップスケール",
+    "promo.tapir.card.title": "動画や写真がぼやけてる？",
+    "promo.tapir.card.video.name": "動画を4Kに高画質化",
+    "promo.tapir.card.video.desc": "古い・小さい・圧縮された動画をくっきりMP4に",
+    "promo.tapir.card.image.name": "写真を4倍に拡大",
+    "promo.tapir.card.image.desc": "小さな写真も大きく鮮明に。登録不要",
+    "promo.tapir.card.ai_tip": "AIで制作中なら、動画は720p・画像は2Kで生成して無料で高画質化。クレジットを節約。",
     "blog.toc": "目次",
     "blog.subtitle": "UploadLessの便利なガイド、実用的なヒント、ときどき更新情報をお届けします。",
     "blog.read_article": "記事を読む",

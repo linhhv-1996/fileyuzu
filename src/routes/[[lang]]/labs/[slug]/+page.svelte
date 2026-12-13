@@ -1,4 +1,5 @@
 <script lang="ts">
+    import TapirPromo from '$lib/components/TapirPromo.svelte';
     import Seo from '$lib/components/Seo.svelte';
     import { page } from '$app/stores';
     import { t, langUrl } from '$lib/i18n/config';
@@ -151,6 +152,8 @@
                     </ul>
                 </div>
                 {/if}
+
+                <TapirPromo />
             </aside>
         </div>
 

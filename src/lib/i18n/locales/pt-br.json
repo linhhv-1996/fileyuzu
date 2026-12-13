@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "GRÁTIS",
-    "promo.tapir.message": "Deixe vídeos de baixa resolução mais nítidos",
-    "promo.tapir.cta": "Amplie grátis com Tapir",
+    "promo.tapir.card.title": "Vídeo ou foto borrados?",
+    "promo.tapir.card.video.name": "Leve seu vídeo a 4K",
+    "promo.tapir.card.video.desc": "Vídeos antigos ou comprimidos viram MP4 nítido",
+    "promo.tapir.card.image.name": "Amplie fotos em 4x",
+    "promo.tapir.card.image.desc": "Fotos pequenas, grandes e nítidas. Sem cadastro",
+    "promo.tapir.card.ai_tip": "Cria com IA? Gere vídeo em 720p ou imagem em 2K, amplie de graça e economize créditos.",
     "blog.toc": "Sumário",
     "blog.subtitle": "Guias úteis, dicas práticas e atualizações do UploadLess.",
     "blog.read_article": "Ler artigo",

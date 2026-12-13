@@ -1293,7 +1293,7 @@ RESPONSIVE
         gap: 16px;
         box-shadow: 0 14px 36px rgba(22, 50, 63, .14);
         z-index: 100;
-        max-height: calc(100vh - 94px);
+        max-height: calc(100vh - 56px);
         overflow-y: auto;
     }
 

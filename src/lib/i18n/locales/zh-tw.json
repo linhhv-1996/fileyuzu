@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "免費",
-    "promo.tapir.message": "讓低解析度影片更清晰銳利",
-    "promo.tapir.cta": "免費提升解析度",
+    "promo.tapir.card.title": "影片、照片糊糊的？",
+    "promo.tapir.card.video.name": "影片升級到 4K",
+    "promo.tapir.card.video.desc": "老舊、低畫質、壓縮過的影片變清晰 MP4",
+    "promo.tapir.card.image.name": "照片放大 4 倍",
+    "promo.tapir.card.image.desc": "小圖也能放大又清楚，免註冊",
+    "promo.tapir.card.ai_tip": "用 AI 創作？影片先生成 720p、圖片先生成 2K，再免費放大，省下點數。",
     "blog.toc": "目錄",
     "blog.subtitle": "來自 UploadLess 的實用指南、技巧分享，以及偶爾的更新消息。",
     "blog.read_article": "閱讀文章",

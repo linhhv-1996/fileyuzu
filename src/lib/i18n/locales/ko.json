@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "무료",
-    "promo.tapir.message": "저해상도 영상을 더 선명하고 또렷하게",
-    "promo.tapir.cta": "무료로 업스케일",
+    "promo.tapir.card.title": "영상이나 사진이 흐릿한가요?",
+    "promo.tapir.card.video.name": "영상을 4K로 업스케일",
+    "promo.tapir.card.video.desc": "오래되고 작거나 압축된 영상을 선명한 MP4로",
+    "promo.tapir.card.image.name": "사진 4배 확대",
+    "promo.tapir.card.image.desc": "작은 사진도 크고 또렷하게. 가입 불필요",
+    "promo.tapir.card.ai_tip": "AI로 만드나요? 영상은 720p, 이미지는 2K로 생성한 뒤 무료 업스케일로 크레딧을 아끼세요.",
     "blog.toc": "목차",
     "blog.subtitle": "UploadLess의 유용한 가이드, 실용적인 팁, 그리고 가끔 전하는 업데이트.",
     "blog.read_article": "글 읽기",

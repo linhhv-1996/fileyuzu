@@ -1,7 +1,10 @@
 {
-    "promo.tapir.badge": "ฟรี",
-    "promo.tapir.message": "ทำให้วิดีโอความละเอียดต่ำคมชัดยิ่งขึ้น",
-    "promo.tapir.cta": "อัปสเกลฟรีกับ Tapir",
+    "promo.tapir.card.title": "วิดีโอหรือรูปเบลอ?",
+    "promo.tapir.card.video.name": "อัปสเกลวิดีโอเป็น 4K",
+    "promo.tapir.card.video.desc": "คลิปเก่า เล็ก หรือถูกบีบอัด กลายเป็น MP4 คมชัด",
+    "promo.tapir.card.image.name": "ขยายรูป 4 เท่า",
+    "promo.tapir.card.image.desc": "รูปเล็กก็ใหญ่และคมได้ ไม่ต้องสมัคร",
+    "promo.tapir.card.ai_tip": "สร้างงานด้วย AI? สร้างวิดีโอ 720p หรือรูป 2K แล้วอัปสเกลฟรี ประหยัดเครดิต",
     "blog.toc": "สารบัญ",
     "blog.subtitle": "คู่มือที่เป็นประโยชน์ เคล็ดลับใช้งานจริง และอัปเดตใหม่ ๆ จาก UploadLess",
     "blog.read_article": "อ่านบทความ",

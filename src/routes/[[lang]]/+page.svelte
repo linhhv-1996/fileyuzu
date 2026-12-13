@@ -1,4 +1,5 @@
 <script lang="ts">
+    import TapirPromo from '$lib/components/TapirPromo.svelte';
     import Seo from '$lib/components/Seo.svelte';
     import { page } from '$app/stores';
     import { t, langUrl } from '$lib/i18n/config';
@@ -240,6 +241,7 @@
                 </a>
             {/each}
         </div>
+        <TapirPromo />
         <div class="sidebar-ad">
 <!--             <YandexBanner
                 adKey={adsConfig.yandex_banner_sidebar_home.id} 

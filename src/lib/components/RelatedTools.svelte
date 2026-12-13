@@ -2,6 +2,7 @@
     import { page } from '$app/stores';
     import { t, langUrl } from '$lib/i18n/config';
     import type { ToolConfig } from '$lib/config/tools';
+    import TapirPromo from '$lib/components/TapirPromo.svelte';
     // import BannerMondiads from './Ads/BannerMondiads.svelte';
 
     let { title = '', tools = [], mobile = false }: { title?: string, tools?: ToolConfig[], mobile?: boolean } = $props();
@@ -25,6 +26,8 @@
         {/each}
     </div>
 </div>
+
+<TapirPromo />
 
 <!-- <div class="mt-4">
     <BannerMondiads />
